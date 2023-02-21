@@ -1,1 +1,3 @@
-Welcome to the 0_ressources wiki!
+Bienvenue sur le wiki du cours. 
+
+
