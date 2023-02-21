@@ -28,3 +28,25 @@ Le projet se focalise sur
 - **Checkpoints collaboratif** (3/20) 
 1. Partage de code
 2. Co-authorship
+
+## Collaborations 
+
+Même si les rapports finaux seront individuels, nous encourageons fortement la collaboration lors de ce projet. Aidez-vous, partager du codes, des connaissances, des techniques. 
+
+Afin d'encourager ce partage, nous le récompenserons de deux manières : 
+
+### Partage de code
+
+Lorsque vous développez des morceaux de codes d'intérêt commun, propres au projet, vous pouvez les partager sur le repertoire dédié ([https://github.com/LBRAI2219-2023/codes_partages](https://github.com/LBRAI2219-2023/codes_partages)). Nous évaluerons les codés ainsi partagés et les validerons si ils sont utile pour l'ensemble du groupe. LEs codes ainsi validés rapporterons des points pour le rapport final
+
+## Co-authorship
+
+La recherche scientifique est une aventure collaborative. Depuis la naissance de la science moderne, les scientifiques ont collaborés et ont formalisés ces collaborations au travers de publications scientifiques communes. De la même manière, vous pouvez mettre en avant les personnes qui vous ont aidé lors de votre travail en les rajoutant comme *co-auteurs* ou *co-autrices* sur votre rapport. 
+
+Le choix des  *co-auteurs* ou *co-autrices* est laissé libre, mais doit être justifié dans le rapport. Les aides techniques, partages de codés et aides théoriques sont des raisons considérées comme valables. 
+
+
+
+
+
+
