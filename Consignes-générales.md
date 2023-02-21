@@ -14,6 +14,8 @@ Le projet se focalise sur
 
 - **Deliverable final:** Document Rmarkdown ou Jupyter notebook qui tourne
 
+Le rapport doit être rendu ici : [https://classroom.github.com/a/7ksZ7Wpf](https://classroom.github.com/a/7ksZ7Wpf)
+
 - **Checkpoints techniques** (11/20): 
 1. Utilisation des modèles individuels
 2. Couplage entre les modèles racinaires et le modèle de culture
