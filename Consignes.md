@@ -39,7 +39,7 @@ Afin d'encourager ce partage, nous le récompenserons de deux manières :
 
 Lorsque vous développez des morceaux de codes d'intérêt commun, propres au projet, vous pouvez les partager sur le repertoire dédié ([https://github.com/LBRAI2219-2023/codes_partages](https://github.com/LBRAI2219-2023/codes_partages)). Nous évaluerons les codés ainsi partagés et les validerons si ils sont utile pour l'ensemble du groupe. LEs codes ainsi validés rapporterons des points pour le rapport final
 
-## Co-authorship
+### Co-authorship
 
 La recherche scientifique est une aventure collaborative. Depuis la naissance de la science moderne, les scientifiques ont collaborés et ont formalisés ces collaborations au travers de publications scientifiques communes. De la même manière, vous pouvez mettre en avant les personnes qui vous ont aidé lors de votre travail en les rajoutant comme *co-auteurs* ou *co-autrices* sur votre rapport. 
 
