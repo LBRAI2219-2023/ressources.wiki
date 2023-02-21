@@ -1,1 +1,0 @@
-[Site du cours](https://lbrai2219-2023.github.io/)
